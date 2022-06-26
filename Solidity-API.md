@@ -18,6 +18,9 @@ now you can use ``instance`` to call the contract methods.
 Below all the methods available.
 The last parameter is always ``, {from: accounts[0]}``, which I don't consider in this list.
 
+* **write** functions require spending, and return nothing if they worked, or return a Metamask error if they didn't work
+* **read** functions don't require spending, no Metamask approval, and always return something
+
 # User methods
 
 ## nameOf(string address)
@@ -60,6 +63,11 @@ returns the object of a Group id
 
 create a new group
 returns true
+
+## removeMeFromGroup(uint groupID)
+**write**
+
+remove current user from groupID
 
 # Token methods
 
