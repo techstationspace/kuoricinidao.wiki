@@ -54,7 +54,7 @@ returns the object of a Group id
 * string[] members (array of strings of members addresses)
 * uint[] tokenIds (array of ID of tokens of the group)
 * uint[] candidateIds ( not used - obsolete )
-* uint[] candidateTokenIds (array of ID of candidates tokens, users, quorums that need voting)
+* uint[] candidateTokenIds (array of ID of candidates tokens, users, quorums that need voting, use )
 * uint voteThreshold (vote threshold of the group DAO)
 * string invitationLink (group invitation link string)
 
@@ -62,7 +62,6 @@ returns the object of a Group id
 **write**
 
 create a new group
-returns true
 
 ## removeMeFromGroup(uint groupID)
 **write**
@@ -101,9 +100,69 @@ Array of:
 
 # DAO Voting methods
 
-## changeToken(string link)
+## changeToken(uint value, string name, uint supply, uint duration, uint groupid, uint candtype)
+**write**
+
+The most complex method in KuoriciniDAO. *All changes proposal* are created with this token.
+*Note* is called changeToken but is the same to propose any candidate, depending on candtype:
+*Note input parameters can have different values depending on which candtype!*
+
+candtype can be
+```
+    0 : new address (candidate new address in a group)
+    1 : new token (candidate a new token)
+    2 : change existing token
+    3 : new quorum 
+```
+### if candtype==0 (candidate a new address in a group)
+* uint value  always 0
+* string name is the address of the candidate
+* uint supply always 0
+* uint duration always 0
+* uint groupid is the group to candidate the user
+
+### if candtype==1 (candidate a new token)
+* uint value  always 0
+* string name, candidate name of the token 
+* uint supply, candidate supply for period
+* uint duration, candidate duration of the period
+* uint groupid, groupID for which the token is candidate
+
+### if candtype==2 (change existing token)
+* uint value, tokenID to change
+* string name, candidate name of the token 
+* uint supply, candidate supply for period
+* uint duration, candidate duration of the period
+* uint groupid, groupID for which the token is candidate
+
+### if candtype==3 (new quorum)
+* uint value, value of the quorum from 1 (10%) to 10 (100%)
+* string name, always empty
+* uint supply, always 0
+* uint duration, always 0
+* uint groupid, groupID for which propose a new qorum
+
+## getGroupCandidateTokens(uint groupid)
 **read**
 
+Get candidates *array of objects* to be voted
+Array of:
+* uint id, candidate token ID if candType==2, threshold value if candType==3
+* uint candType, 0,1,2,3 see method ``changeToken``
+* string name, token name if candType is 1 or 2
+* uint roundSupply, token supply if candType is 1 or 2
+* uint roundDuration, token duration if candType is 1 or 2
+* address candidateAddress, candidate address if candType is 0
+* uint votes, number of votes up to now
+* address[] voters, address of voters (will change)
+
+## voteCandidateToken(uint groupid, uint candidateTokenId, uint vote)
+**write**
+
+Votes for a candidate Token. 
+* groupid, group id
+* candidateTokenId, candidate token ID to vote 
+* uint vote, vote can be > 1 (positive) or 0 (not positive) 
 
 
 # invitation Link methods
