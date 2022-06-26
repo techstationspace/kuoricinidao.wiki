@@ -61,8 +61,30 @@ returns true
 ## getUserTokens(uint groupid)
 **read**
 
-returns the objects of all the tokens of a user (in a specific group)
+returns the **array of objects** of all the tokens of a user (in a specific group)
+Array of:
+* uint tokenID (ID of the Group Token)
+* uint gTokenBalance (total balance of tokens accumulated by the user)
+* uint xBalance (balance of tokens remaining to spend in the period)
 
+## getToken(uint tokenID)
+**read**
+
+returns object properties of the token with specific ID:
+* string name (token name)
+* uint roundSupply (how many tokens available for each round)
+* uint roundDuration (how long is the round in seconds)
+* uint timestamp (previous marked period - *obsolete*)
+
+## transferToken(uint tokenId, string receiverAddress, uint count)
+**write**
+
+sends count number of tokens from the current user to receiver address
+returns true
+Array of:
+* uint tokenId (ID of the Group Token)
+* uint gTokenBalance (total balance of tokens accumulated by the user)
+* uint xBalance (balance of tokens remaining to spend in the period)
 
 
 
