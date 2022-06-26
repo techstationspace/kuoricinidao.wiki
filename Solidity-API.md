@@ -28,6 +28,11 @@ returns the name of address
 user.name = await instance.nameOf(user.address, {from: accounts[0]});
 ```
 
+## nameSet(string name)
+**write**
+
+sets the username
+
 # Group methods
 
 ## myGroups()
@@ -86,14 +91,23 @@ Array of:
 * uint gTokenBalance (total balance of tokens accumulated by the user)
 * uint xBalance (balance of tokens remaining to spend in the period)
 
+# DAO Voting methods
+
+## changeToken(string link)
+**read**
+
 
 
 # invitation Link methods
 
-## checkInvitationLink(string link)
+## checkInvitationLink(string invitationlink)
 **read**
 
 returns 0 if link is invalid, id of a group >0 if link is invitation of a group
 * uint the id of the group invited. If 0, the link is not valid
 
+## groupNameByInvitation(uint groupid, string invitationlink)
+**read**
 
+If you are not part of a group, you cannot call getGroup. So you need this function which returns the group name using the invitation link.
+* string name
