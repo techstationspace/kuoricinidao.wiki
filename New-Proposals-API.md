@@ -52,5 +52,8 @@ Propose a new Member
 - address memberAddress
 
 # Vote
-## voteProposal(uint proposalId)
-### write, returns bool true/false
+## voteProposal(uint proposalId, uint vote)
+### write
+votes a Proposal
+- uint id of Proposal
+- vote > 0, positive
