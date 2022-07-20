@@ -6,15 +6,6 @@ Propose a new quorum:
 - 0 < val < 10
 - groupid: the group id of the proposal
 
-## getQuorumProposals(uint groupid) 
-### read, returns:
-- uint proposalId
-- address proposer
-- uint votes
-- bool voted
-- uint timestamp
-- uint quorum
-
 ##proposeToken(uint tokenId, string name, uint duration, uint supply)
 ### write
 Propose a new Token or exiting Token
@@ -38,7 +29,7 @@ Propose a new Member
 - uint timestamp
 - uint quorum
 
-##getTokenProposals
+## getTokenProposals
 ### read, returns:
 - uint proposalId
 - address proposer
@@ -51,7 +42,7 @@ Propose a new Member
 - uint supply
 - book new
 
-##getMemberProposals
+## getMemberProposals
 ### read, returns:
 - uint proposalId
 - address proposer
