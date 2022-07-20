@@ -6,7 +6,7 @@ Propose a new quorum:
 - 0 < val < 10
 - groupid: the group id of the proposal
 
-##proposeToken(uint tokenId, string name, uint duration, uint supply)
+## proposeToken(uint tokenId, string name, uint duration, uint supply)
 ### write
 Propose a new Token or exiting Token
 - tokenId=0 if new token? o mettiamo un bool
@@ -14,7 +14,7 @@ Propose a new Token or exiting Token
 - uint duration
 - uint supply
 
-##proposeMember(address newaddress)
+## proposeMember(address newaddress)
 ### write
 Propose a new Member
 - address memberaddress
