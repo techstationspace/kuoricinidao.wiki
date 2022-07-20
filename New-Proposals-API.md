@@ -1,11 +1,11 @@
 ## ProposeQuorum(uint val, uint groupid)
-# write
+### write
 Propose a new quorum:
 - 0 < val < 10
 - groupid: the group id of the proposal
 
 ## getQuorumProposals(uint groupid) 
-# read, returns:
+### read, returns:
 - uint proposalId
 - address proposer
 - uint votes
