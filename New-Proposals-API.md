@@ -14,10 +14,11 @@ Propose a new Token or exiting Token
 - uint duration
 - uint supply
 
-## proposeMember(address newaddress)
+## proposeMember(string inviteLink, uint groupid)
 ### write
 Propose a new Member
-- address memberaddress
+- inviteLink string of the invitation link
+- groupid group the member proposes
 
 # getter 
 ## getQuorumProposals(uint groupid) 
