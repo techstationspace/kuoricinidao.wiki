@@ -51,4 +51,6 @@ Propose a new Member
 - uint timestamp
 - address memberAddress
 
-
+# Vote
+## voteProposal(uint proposalId)
+### write, returns bool true/false
