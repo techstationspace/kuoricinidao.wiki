@@ -70,8 +70,9 @@ Propose a new Member
 - address memberAddress
 
 # Vote
-## voteProposal(uint proposalId, uint vote)
+## voteProposal(uint proposalId, uint vote, uint groupid)
 ### write
 votes a Proposal
 - uint id of Proposal
 - vote > 0, positive
+- uint group id
