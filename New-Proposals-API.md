@@ -16,7 +16,7 @@ Propose a new Token or exiting Token
 ## proposeTokenChange(uint tokenId, string name, uint duration, uint supply)
 ### write
 Propose a new Token or exiting Token
-- tokenId=0 
+- uint token id
 - string name
 - uint duration
 - uint supply
