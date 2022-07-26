@@ -5,5 +5,6 @@
 5. quanto manca
 
 
-LATER
+## LATER
 6. sistemare gli id e contract class
+7. propose Proposal expiration  time
