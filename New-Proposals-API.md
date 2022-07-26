@@ -37,18 +37,28 @@ Propose a new Member
 - uint expiration
 - uint quorum
 
-## getProposalsToken(uint groupid) 
+## getProposalsTokenNew(uint groupid) 
 ### read, returns:
 - uint proposalId
 - address proposer
 - uint votes
 - bool voted
 - uint expiration
-- uint tokenId 
 - string name
 - uint duration
 - uint supply
-- book new
+
+## getProposalsTokenChange(uint groupid) 
+### read, returns:
+- uint proposalId
+- address proposer
+- uint votes
+- bool voted
+- uint expiration
+- uint tokenId
+- string name
+- uint duration
+- uint supply
 
 ## getProposalsMember(uint groupid) 
 ### read, returns:
