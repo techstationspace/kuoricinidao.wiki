@@ -4,3 +4,6 @@
 4. chi fa la proposta
 5. quanto manca
 
+
+LATER
+6. sistemare gli id e contract class
