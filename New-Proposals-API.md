@@ -34,7 +34,7 @@ Propose a new Member
 - address proposer
 - uint votes
 - bool voted
-- uint timestamp
+- uint expiration
 - uint quorum
 
 ## getProposalsToken(uint groupid) 
@@ -43,7 +43,7 @@ Propose a new Member
 - address proposer
 - uint votes
 - bool voted
-- uint timestamp
+- uint expiration
 - uint tokenId 
 - string name
 - uint duration
@@ -56,7 +56,7 @@ Propose a new Member
 - address proposer
 - uint votes
 - bool voted
-- uint timestamp
+- uint expiration
 - address memberAddress
 
 # Vote
