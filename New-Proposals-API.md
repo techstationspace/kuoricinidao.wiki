@@ -1,15 +1,22 @@
 # setter
 
-## ProposeQuorum(uint val, uint groupid)
+## proposeQuorum(uint val, uint groupid)
 ### write
 Propose a new quorum:
 - 0 < val < 10
 - groupid: the group id of the proposal
 
-## proposeToken(uint tokenId, string name, uint duration, uint supply)
+## proposeTokenNew(string name, uint duration, uint supply)
 ### write
 Propose a new Token or exiting Token
-- tokenId=0 if new token? o mettiamo un bool
+- string name
+- uint duration
+- uint supply
+
+## proposeTokenChange(uint tokenId, string name, uint duration, uint supply)
+### write
+Propose a new Token or exiting Token
+- tokenId=0 
 - string name
 - uint duration
 - uint supply
