@@ -28,7 +28,7 @@ Propose a new Member
 - groupid group the member proposes
 
 # getter 
-## getQuorumProposals(uint groupid) 
+## getProposalsQuorum(uint groupid) 
 ### read, returns:
 - uint proposalId
 - address proposer
@@ -37,7 +37,7 @@ Propose a new Member
 - uint timestamp
 - uint quorum
 
-## getTokenProposals(uint groupid) 
+## getProposalsToken(uint groupid) 
 ### read, returns:
 - uint proposalId
 - address proposer
@@ -50,7 +50,7 @@ Propose a new Member
 - uint supply
 - book new
 
-## getMemberProposals(uint groupid) 
+## getProposalsMember(uint groupid) 
 ### read, returns:
 - uint proposalId
 - address proposer
