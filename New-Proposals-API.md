@@ -3,7 +3,7 @@
 ## proposeQuorum(uint val, uint groupid)
 ### write
 Propose a new quorum:
-- 0 < val < 10
+- 0 < val <= 10
 - groupid: the group id of the proposal
 
 ## proposeTokenNew(string name, uint duration, uint supply)
