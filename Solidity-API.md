@@ -116,7 +116,7 @@ candtype can be
 ```
 ### if candtype==0 (candidate a new address in a group)
 * uint value  always 0
-* string name is the address of the candidate
+* string name is the group invitation Link
 * uint supply always 0
 * uint duration always 0
 * uint groupid is the group to candidate the user
