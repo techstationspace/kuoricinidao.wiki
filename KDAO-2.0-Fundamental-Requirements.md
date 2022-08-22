@@ -7,3 +7,4 @@ FUNDAMENTAL REQUIREMENTS
 5. degradation of token received
 6. team of teams
 7. Encryption of tokens and votes
+8. invitation-token rather than link
