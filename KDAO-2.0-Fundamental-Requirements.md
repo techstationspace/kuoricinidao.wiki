@@ -6,3 +6,4 @@ FUNDAMENTAL REQUIREMENTS
 4. allow badges after certain thresholds of token received (to be agreed with a vote)
 5. degradation of token received
 6. team of teams
+7. Encryption of tokens and votes
